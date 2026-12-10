@@ -1,24 +1,10 @@
 {
   "dealership": "Kootenay Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-11-18T19:25:27",
-  "vehicle_count": 107,
+  "generated_at": "2026-12-10T02:41:43",
+  "vehicle_count": 102,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Used2007 Honda Odyssey EX-L, stk P2144A, for sale in Trail, BC",
-      "vin": "5FNRL38747B501342",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/6e630c8db47b.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2013 Ram 1500 Outdoorsman, stk P1984B, for sale in Trail, BC",
-      "vin": "1C6RR7GT8DS551199",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/848ee15f698e.html",
-      "condition": "used",
-      "price": 18498.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Used2015 Yamaha XV1900 Roadliner, stk P1621B, for sale in Trail, BC",
       "vin": "JYAVP21N9FA000472",
@@ -52,39 +38,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2018 Jeep Cherokee TRAILHAWK, stk 26172A, for sale in Trail, BC",
-      "vin": "1C4PJMBX1JD581404",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/259916f1d93f.html",
-      "condition": "used",
-      "price": 48455.0,
-      "price_currency": "CAD"
+      "name": "Used2018 Ford F-150 PLATINUM, stk 27034A, for sale in Trail, BC",
+      "vin": "1FTEW1EG1JFC17569",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/d7d0f2855ca7.html",
+      "condition": "used"
     },
     {
-      "name": "Used2018 POLARIS RZR 900 + Plow, stk 26098A, for sale in Trail, BC",
+      "name": "Used2018 Polaris RZR 900 + Plow, stk 26098A, for sale in Trail, BC",
       "vin": "3NSVAA875JH461565",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/b3ac8bf9d07b.html",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/8df6f4d34146.html",
       "condition": "used",
       "price": 8950.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2019 Dodge Grand Caravan CANADA VALUE PACKAGE, stk 27037A, for sale in Trail, BC",
-      "vin": "2C4RDGBG7KR664500",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/7da48cda87cd.html",
-      "condition": "used",
-      "price": 19989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2019 Honda Civic Sedan TOURING, stk P2144, for sale in Trail, BC",
-      "vin": "2HGFC1F92KH100601",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/bc78529da387.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2019 Ram 1500 REBEL, stk 23064C, for sale in Trail, BC",
-      "vin": "1C6SRFLT0KN533244",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/045875b3a665.html",
+      "name": "Used2019 Dodge Grand Caravan GRAND CARAVAN, stk 26003B, for sale in Trail, BC",
+      "vin": "2C4RDGBG9KR608283",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/1d2a8cb8c88a.html",
       "condition": "used"
     },
     {
@@ -99,14 +69,24 @@
       "name": "Used2020 Ram 2500 POWER WAGON, stk 26019A, for sale in Trail, BC",
       "vin": "3C6TR5EJ3LG250132",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/8114b0d3f150.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 43498.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "Used2021 Jeep Grand Cherokee L LIMITED, stk 26003A, for sale in Trail, BC",
-      "vin": "1C4RJKBG7M8156473",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/15e617c70cd5.html",
+      "name": "Used2021 Jeep Wrangler UNLIMITED SPORT, stk 26175A, for sale in Trail, BC serving Kelowna",
+      "vin": "1C4HJXDN3MW791609",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/38cc08c13e2b.html",
       "condition": "used",
-      "price": 29998.0,
+      "price": 31989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Used2021 Jeep Wrangler UNLIMITED SPORT, stk 26157A, for sale in Trail, BC serving Kelowna",
+      "vin": "1C4HJXDG8MW841325",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/8ed165d78b49.html",
+      "condition": "used",
+      "price": 32989.0,
       "price_currency": "CAD"
     },
     {
@@ -124,34 +104,32 @@
       "condition": "used"
     },
     {
-      "name": "Used2022 Jeep Compass NORTH, stk 26006A, for sale in Trail, BC",
-      "vin": "3C4NJDBB5NT141942",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/a22b9a32d3fb.html",
+      "name": "Used2022 Ram 1500 Classic EXPRESS, stk 26042A, for sale in Trail, BC serving Fruitvale",
+      "vin": "3C6RR7KT0NG358433",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/e0d663dff9c6.html",
       "condition": "used",
-      "price": 22989.0,
+      "price": 33498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2022 Ram 1500 Classic SLT, stk P1959B, for sale in Trail, BC",
-      "vin": "1C6RR7LT5NS243379",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/3bc6f9452aed.html",
-      "condition": "used",
-      "price": 38989.0,
-      "price_currency": "CAD"
+      "name": "Used2022 Ram 1500 Classic SLT, stk P2151, for sale in Trail, BC serving British Columbia",
+      "vin": "1C6RR7LG1NS241504",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/48fdd9ed8859.html",
+      "condition": "used"
     },
     {
-      "name": "Used2022 Ram 1500 SPORT, stk P2039A, for sale in Trail, BC",
-      "vin": "1C6SRFVT2NN416265",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/c688829d8e72.html",
+      "name": "Used2022 Ram 1500 SPORT, stk P2152, for sale in Trail, BC serving Rossland",
+      "vin": "1C6SRFVT1NN437771",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/d02cc5aee9a8.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2022 Ram 1500 LARAMIE, stk P2146A, for sale in Trail, BC",
+      "vin": "1C6SRFJT9NN476257",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/d726bf6564a7.html",
       "condition": "used",
       "price": 44989.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "Used2022 Tesla Model 3 BASE, stk P2143, for sale in Trail, BC",
-      "vin": "5YJ3E1EA6NF211279",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/d4b29fd4a1ec.html",
-      "condition": "used"
     },
     {
       "name": "Used2023 Jeep Wrangler RUBICON, stk P2116, for sale in Trail, BC",
@@ -162,11 +140,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2023 Ram 1500 Classic SLT, stk P2101, for sale in Trail, BC",
-      "vin": "3C6RR7LT4PG666559",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/f13edce68be1.html",
+      "name": "Used2023 Ram 1500 SPORT, stk 27017A, for sale in Trail, BC",
+      "vin": "1C6SRFTT5PN668114",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/51e0d8774fdf.html",
       "condition": "used",
-      "price": 38498.0,
+      "price": 82480.0,
       "price_currency": "CAD"
     },
     {
@@ -186,32 +164,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2023 Toyota Tacoma TRD Sport, stk P2129, for sale in Trail, BC",
-      "vin": "3TYDZ5BN9PT036634",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/ca709146e66b.html",
-      "condition": "used",
-      "price": 48989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Used2024 Chevrolet Trax 1RS, stk P2140, for sale in Trail, BC",
-      "vin": "KL77LGE27RC057961",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/ae1206f35825.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2024 Jeep Grand Cherokee LIMITED, stk 27036A, for sale in Trail, BC",
       "vin": "1C4RJHBG7RC218638",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/a78b50c0d581.html",
       "condition": "used",
-      "price": 75340.0,
+      "price": 39989.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Used2025 Honda CIVIC SEDAN HYBRID SPORT TOURING, stk P2142, for sale in Trail, BC",
-      "vin": "2HGFE4F87SH008368",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/e67676195846.html",
-      "condition": "used"
+      "name": "Used2024 Ram 3500 LARAMIE, stk 26178A, for sale in Trail, BC",
+      "vin": "3C63R3EL9RG360150",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/dfc85928d706.html",
+      "condition": "used",
+      "price": 79989.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2025 Jeep Wrangler WILLYS, stk P2141, for sale in Trail, BC",
@@ -230,10 +196,12 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Used2026 Mercedes-Benz CLA 250, stk P2139, for sale in Trail, BC",
-      "vin": "W1K5J4HB9TN575095",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/165f57af28dd.html",
-      "condition": "used"
+      "name": "Used2025 Ram 3500 LARAMIE, stk 26180A, for sale in Trail, BC",
+      "vin": "3C63R3EL3SG513241",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/c9fa93c70de8.html",
+      "condition": "used",
+      "price": 116840.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2026 Ram 3500 LARAMIE, stk P2085, for sale in Trail, BC serving British Columbia",
