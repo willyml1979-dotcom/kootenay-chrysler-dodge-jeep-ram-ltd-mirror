@@ -1,7 +1,7 @@
 {
   "dealership": "Kootenay Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-12-10T02:41:43",
-  "vehicle_count": 102,
+  "generated_at": "2026-12-10T12:14:58",
+  "vehicle_count": 101,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -268,27 +268,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New2026 Jeep Cherokee LAREDO, stk 26126, for sale in Trail, BC serving Kelowna",
-      "vin": "3C4PJMB28TT275995",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/45505108d971.html",
-      "condition": "new",
-      "price": 47385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Jeep Cherokee LAREDO, stk 26121, for sale in Trail, BC serving Fruitvale",
-      "vin": "3C4PJMB26TT276000",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/fcbcd2ce20c7.html",
-      "condition": "new",
-      "price": 47385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New2026 Jeep Cherokee LAREDO, stk 26120, for sale in Trail, BC",
       "vin": "3C4PJMB2XTT275996",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/cf846b949c8b.html",
       "condition": "new",
-      "price": 46890.0,
+      "price": 45890.0,
       "price_currency": "CAD"
     },
     {
@@ -296,15 +280,7 @@
       "vin": "3C4PJMC26TT228348",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/743104149ca8.html",
       "condition": "new",
-      "price": 57380.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2026 Jeep Cherokee LAREDO, stk 26149, for sale in Trail, BC serving Fruitvale",
-      "vin": "3C4PJMB21TT275997",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/b29fd3adaf6b.html",
-      "condition": "new",
-      "price": 46890.0,
+      "price": 56880.0,
       "price_currency": "CAD"
     },
     {
@@ -312,7 +288,7 @@
       "vin": "3C4PJMB28TT191112",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/24c3527bcf22.html",
       "condition": "new",
-      "price": 57075.0,
+      "price": 56575.0,
       "price_currency": "CAD"
     },
     {
@@ -375,7 +351,9 @@
       "name": "New2026 Jeep Gladiator WILLYS, stk 26179, for sale in Trail, BC serving Kelowna",
       "vin": "1C6PJTAG9TL184342",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/700c9fa8d0f2.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 59500.0,
+      "price_currency": "CAD"
     },
     {
       "name": "New2026 Jeep Grand Cherokee L ALTITUDE, stk 26119, for sale in Trail, BC serving Rossland",
@@ -586,27 +564,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027 Chrysler Pacifica AWD Select, stk 27039, for sale in Trail, BC serving British Columbia",
+      "vin": "2C4RC3BG8VR609828",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/439f7855fc70.html",
+      "condition": "new",
+      "price": 64370.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027 Dodge Charger SCAT PACK PLUS, stk 27011, for sale in Trail, BC",
       "vin": "2C3CDAMP8VR606386",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/5c5df3175d48.html",
       "condition": "new",
       "price": 87560.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027 Jeep Wrangler MOAB 392, stk 27034, for sale in Trail, BC",
-      "vin": "1C4RJXSJ3VW581081",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/5e2852b3b054.html",
-      "condition": "new",
-      "price": 108875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New2027 Ram 1500 SPORT, stk 27017, for sale in Trail, BC",
-      "vin": "1C6SRFVT0VN598757",
-      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/e73251ab6658.html",
-      "condition": "new",
-      "price": 92035.0,
       "price_currency": "CAD"
     },
     {
@@ -618,11 +588,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027 Ram 1500 REBEL, stk 27016, for sale in Trail, BC serving Rossland",
+      "vin": "1C6SRFLT6VN598748",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/6c0e6b9bcf0e.html",
+      "condition": "new",
+      "price": 87160.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027 Ram 1500 REBEL, stk 27014, for sale in Trail, BC serving Fruitvale",
       "vin": "1C6SRFLT4VN598750",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/9ab96fa6879b.html",
       "condition": "new",
-      "price": 92260.0,
+      "price": 87260.0,
       "price_currency": "CAD"
     },
     {
@@ -658,11 +636,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New2027 Ram 1500 SPORT, stk 27018, for sale in Trail, BC",
+      "vin": "1C6SRFVT9VN598756",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/ef258c7fb9b9.html",
+      "condition": "new",
+      "price": 92135.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New2027 Ram 1500 REBEL, stk 27031, for sale in Trail, BC serving Rossland",
+      "vin": "1C6SRFLT0VN598745",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/91e777ff9a0e.html",
+      "condition": "new",
+      "price": 86565.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New2027 Ram 2500 BLACK EXPRESS, stk 27026, for sale in Trail, BC serving Fruitvale",
       "vin": "3C63R5CL0VG409325",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/cb045e80726b.html",
       "condition": "new",
-      "price": 99405.0,
+      "price": 90905.0,
       "price_currency": "CAD"
     },
     {
@@ -670,7 +664,7 @@
       "vin": "3C63R5CL7VG409323",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/new/c46eb69ed864.html",
       "condition": "new",
-      "price": 98810.0,
+      "price": 90310.0,
       "price_currency": "CAD"
     },
     {
