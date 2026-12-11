@@ -1,7 +1,7 @@
 {
   "dealership": "Kootenay Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-12-10T12:14:58",
-  "vehicle_count": 101,
+  "generated_at": "2026-12-11T00:16:55",
+  "vehicle_count": 102,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -18,7 +18,7 @@
       "vin": "1C6RR7MT6GS207069",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/91328cb5f0ff.html",
       "condition": "used",
-      "price": 28749.0,
+      "price": 28498.0,
       "price_currency": "CAD"
     },
     {
@@ -41,14 +41,16 @@
       "name": "Used2018 Ford F-150 PLATINUM, stk 27034A, for sale in Trail, BC",
       "vin": "1FTEW1EG1JFC17569",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/d7d0f2855ca7.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 32498.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Used2018 Polaris RZR 900 + Plow, stk 26098A, for sale in Trail, BC",
       "vin": "3NSVAA875JH461565",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/8df6f4d34146.html",
       "condition": "used",
-      "price": 8950.0,
+      "price": 8498.0,
       "price_currency": "CAD"
     },
     {
@@ -58,11 +60,17 @@
       "condition": "used"
     },
     {
+      "name": "Used2019 Hyundai Santa Fe XL PREFERRED, stk P2154, for sale in Trail, BC",
+      "vin": "KM8SNDHF9KU297500",
+      "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/1cc855da9739.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2020 Jeep Gladiator OVERLAND, stk 26142A, for sale in Trail, BC",
       "vin": "1C6HJTFGXLL183486",
       "url": "https://willyml1979-dotcom.github.io/kootenay-chrysler-dodge-jeep-ram-ltd-mirror/used/a20e42f6f0ce.html",
       "condition": "used",
-      "price": 34889.0,
+      "price": 33898.0,
       "price_currency": "CAD"
     },
     {
